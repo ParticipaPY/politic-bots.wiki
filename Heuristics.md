@@ -1,1 +1,0 @@
-List of implemented heuristics
