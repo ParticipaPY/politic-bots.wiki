@@ -1,0 +1,1 @@
+Heuristic implemented in the method `default_twitter_account` of `src/bot_detector/heuristics/simple.py` that counts the number of default elements present in the given account.
