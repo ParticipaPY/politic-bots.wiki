@@ -1,0 +1,1 @@
+Heuristic implemented through the method `location` of `src/bot_detector/heuristics/simple.py` that returns 1 if the given user does not provide location information in her account, 0 otherwise.
