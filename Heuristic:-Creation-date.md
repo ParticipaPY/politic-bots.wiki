@@ -1,0 +1,1 @@
+Heuristic implemented in the method `creation_date` of `src/bot_detector/heuristics/simple.py` that returns 1 if the account was created during the current year 0 otherwise. 
